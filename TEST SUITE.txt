@@ -1,0 +1,83 @@
+TC01 - Positive Full Submission
+Test Case ID	TC01_PositiveFullFormy
+Objective	Submit the form with all valid inputs
+Precondition	Form page is accessible at /form
+
+Steps:
+
+Launch Microsoft Edge and navigate to the Formy site at /form.
+
+Enter John in the First Name field.
+
+Enter Doe in the Last Name field.
+
+Enter QA Engineer in the Job Title field.
+
+Select College from the Education dropdown.
+
+Select Male in the Sex radio options.
+
+Enter 5 in the Years of Experience field.
+
+Open the Date Picker and choose a valid date (e.g., today's date).
+
+Click the Submit button.
+
+Wait for the success message to appear.
+
+| Expected Result | Success message like “The form was successfully submitted!” is displayed. Screenshot captured and test marked as passed. |
+
+TC02 - Missing Required Fields
+Test Case ID	TC02_MissingRequired_Formy
+Objective	Validate form behavior with missing required fields
+
+Steps:
+
+Open Microsoft Edge and navigate to the Formy form page.
+
+Leave the First Name and Last Name fields empty.
+
+Fill in the other fields with valid data.
+
+Click the Submit button.
+
+Observe for inline error messages or browser validation pop-ups.
+
+| Expected Result | Form submission is blocked. Required fields are highlighted or show validation messages. Screenshot is taken for reporting. |
+
+
+TC03 - Date Picker Validation
+Test Case ID	TC04_DatePicker_Formy
+Objective	Validate submission with missing or invalid date
+
+Steps: 
+
+Open the form in Microsoft Edge.
+
+Fill all fields except the Date Picker.
+
+Click the Submit button.
+
+Observe whether the form allows submission or blocks it due to missing date.
+
+Repeat the test by typing an invalid date manually (e.g., 13/32/2025) if the field allows.
+
+| Expected Result | Form is not submitted until a valid date is entered. Validation or browser error message is displayed. Screenshot on error. |
+
+TC04 - Invalid Long Input
+Test Case ID	TC05_LongText_Formy
+Objective	Test system behavior with excessive text input
+
+Steps:
+
+Open the form page in Microsoft Edge.
+
+Paste a very long string (e.g., 1000+ characters) into the First Name field.
+
+Fill the rest of the form with valid data.
+
+Click the Submit button.
+
+Observe whether the input is accepted, trimmed, or an error is shown.
+
+| Expected Result | Input is either handled gracefully (trimmed or accepted) or blocked with a validation error. Screenshot captured. |

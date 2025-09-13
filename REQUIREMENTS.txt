@@ -1,0 +1,26 @@
+REQUIREMENTS FOR TESTING FORMY WEBSITE
+
+FR-001: The system shall automate filling out the web form available at /form on the Formy application.
+
+FR-002:	The form shall contain the following input fields:
+- First Name (text)
+- Last Name (text)
+- Job Title (text)
+- Education (dropdown)
+- Sex (radio buttons)
+- Years of Experience (number input)
+- Date Picker
+- Checkbox
+- File Upload
+
+FR-003: The automation shall submit the form and verify the presence of a success message (e.g., “The form was successfully submitted!”).
+
+FR-004: The automation shall handle and validate scenarios with missing required fields.
+
+FR-005: The automation shall validate against invalid inputs, such as extremely long text strings, unsupported file formats, or incorrect date formats.
+
+FR-006:	The framework shall use Page Object Model (POM) structure.
+
+FR-007:	The automation shall use explicit waits to handle dynamic UI elements (e.g., date picker, file upload).
+
+FR-008:	The automation shall take screenshots upon failure, and log/report both success and error messages appropriately.

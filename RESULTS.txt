@@ -1,0 +1,44 @@
+RESULTS
+
+TC01 - Positive Full Submission
+Test Case ID	TC01_PositiveFullFormy
+Objective	Submit the form with all valid inputs
+Precondition	Form page is accessible at /form
+
+PASS
+
+
+TC02 - Missing Required Fields
+Test Case ID	TC02_MissingRequired_Formy
+Objective	Validate form behavior with missing required fields
+
+FAILED- Form still submitted with missing information.
+
+
+TC03 - Date Picker Validation
+Test Case ID	TC04_DatePicker_Formy
+Objective	Validate submission with missing or invalid date
+
+FAILED- Form submitted with missing and invalid date 
+
+
+TC04 - Invalid Long Input
+Test Case ID	TC05_LongText_Formy
+Objective	Test system behavior with excessive text input
+
+PASS 
+
+RCM RESULTS
+
+REQUIREMENT COVERAGE MATRIX
+
+Requirement ID	Covered By Test Case(s)		RESULTS
+FR-001		TC01–TC04   			PASS
+FR-002		TC01, TC02			FAIL	
+FR-003		TC01				PASS	
+FR-004		TC02, TC03			FAIL	
+FR-005		TC03, TC04			FAIL
+FR-006		All (via implementation)	FAIL
+FR-007		TC01,TC03			FAIL	
+FR-008		All				FAIL  
+
